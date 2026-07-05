@@ -1,0 +1,468 @@
+# Feed allowlist only. Audience, keywords, and prompts live in separate YAML files.
+sources:
+  - name: Uber Engineering
+    url: https://www.uber.com/blog/engineering/rss/
+    category: software-engineering
+    enabled: false
+    priority: 10
+    notes: "Disabled: live feed validation returned 404/406. Still 406 on 2026-07-06."
+  - name: Airbnb Engineering
+    url: https://medium.com/feed/airbnb-engineering
+    category: software-engineering
+    enabled: true
+    priority: 10
+  - name: Netflix TechBlog
+    url: https://netflixtechblog.com/feed
+    category: software-engineering
+    enabled: true
+    priority: 10
+  - name: Spotify Engineering
+    url: https://engineering.atspotify.com/feed/
+    category: software-engineering
+    enabled: true
+    priority: 9
+    notes: "Re-enabled: feed validated 200 from server on 2026-07-04."
+  - name: GitHub Engineering
+    url: https://github.blog/engineering/feed/
+    category: software-engineering
+    enabled: true
+    priority: 9
+  - name: Stripe Blog
+    url: https://stripe.com/blog/feed.rss
+    category: developer-tools
+    enabled: true
+    priority: 9
+  - name: Cloudflare Blog
+    url: https://blog.cloudflare.com/rss/
+    category: infrastructure
+    enabled: true
+    priority: 9
+  - name: HashiCorp Blog
+    url: https://www.hashicorp.com/blog/feed.xml
+    category: infrastructure
+    enabled: true
+    priority: 9
+  - name: Kubernetes Blog
+    url: https://kubernetes.io/feed.xml
+    category: infrastructure
+    enabled: true
+    priority: 9
+  - name: DigitalOcean Community Tutorials
+    url: https://www.digitalocean.com/rss/community/tutorials.atom
+    category: cloud-infrastructure
+    enabled: true
+    priority: 8
+  - name: AWS Architecture Blog
+    url: https://aws.amazon.com/blogs/architecture/feed/
+    category: architecture
+    enabled: true
+    priority: 8
+  - name: Amazon Builders Library
+    url: https://aws.amazon.com/builders-library/feed/
+    category: architecture
+    enabled: false
+    priority: 8
+    notes: "Disabled: live feed validation returned 404. Still 404 on 2026-07-06."
+  - name: Databricks Blog
+    url: https://www.databricks.com/feed
+    category: data-engineering
+    enabled: true
+    priority: 8
+    notes: "Re-enabled: feed validated 200 from server on 2026-07-04."
+  - name: Confluent Blog
+    url: https://www.confluent.io/rss.xml
+    category: data-engineering
+    enabled: true
+    priority: 8
+  - name: ClickHouse Blog
+    url: https://clickhouse.com/rss.xml
+    category: data-engineering
+    enabled: true
+    priority: 8
+  - name: OpenAI Blog
+    url: https://openai.com/news/rss.xml
+    category: ai-engineering
+    enabled: true
+    priority: 8
+  - name: Anthropic News
+    url: https://www.anthropic.com/news/rss.xml
+    category: ai-engineering
+    enabled: false
+    priority: 8
+    notes: "Disabled: live feed validation returned 404. Still 404 on 2026-07-06."
+  - name: Hugging Face Blog
+    url: https://huggingface.co/blog/feed.xml
+    category: mlops
+    enabled: true
+    priority: 8
+  - name: LangChain Blog
+    url: https://blog.langchain.com/rss/
+    category: agentic-ai
+    enabled: false
+    priority: 7
+    notes: "Disabled: returns 200 but serves HTML instead of a feed (checked from server 2026-07-04, still HTML on 2026-07-06)."
+  - name: Vercel Blog
+    url: https://vercel.com/blog/rss
+    category: developer-tools
+    enabled: true
+    priority: 7
+  - name: simonwillison
+    url: https://simonwillison.net/atom/everything/
+    category: agentic-ai
+    enabled: true
+    priority: 9
+  - name: martinfowler
+    url: https://martinfowler.com/feed.atom
+    category: software-engineering
+    enabled: true
+    priority: 9
+  - name: pragmaticengineer
+    url: https://blog.pragmaticengineer.com/rss/
+    category: engineering-leadership
+    enabled: true
+    priority: 9
+  - name: aws-big-data
+    url: https://aws.amazon.com/blogs/big-data/feed/
+    category: data-platform
+    enabled: true
+    priority: 8
+  - name: infoq
+    url: https://feed.infoq.com/
+    category: software-engineering
+    enabled: true
+    priority: 8
+  - name: stackoverflow-blog
+    url: https://stackoverflow.blog/feed/
+    category: software-engineering
+    enabled: true
+    priority: 7
+  - name: arxiv-cs-ai
+    url: https://rss.arxiv.org/rss/cs.ai
+    category: ai-research
+    enabled: true
+    priority: 6
+  - name: google-deepmind
+    url: https://deepmind.google/blog/rss.xml
+    category: ai-research
+    enabled: true
+    priority: 8
+  - name: microsoft-research
+    url: https://www.microsoft.com/en-us/research/feed/
+    category: ai-research
+    enabled: true
+    priority: 7
+  - name: together-ai
+    url: https://www.together.ai/blog/rss.xml
+    category: ai-engineering
+    enabled: true
+    priority: 8
+  - name: replicate
+    url: https://replicate.com/blog/rss
+    category: ai-infrastructure
+    enabled: true
+    priority: 8
+  - name: vercel
+    url: https://vercel.com/atom
+    category: developer-tools
+    enabled: true
+    priority: 7
+  - name: semianalysis
+    url: https://semianalysis.com/feed/
+    category: ai-infrastructure
+    enabled: true
+    priority: 7
+  - name: chip-huyen
+    url: https://huyenchip.com/feed.xml
+    category: mlops
+    enabled: true
+    priority: 8
+  - name: eugene-yan
+    url: https://eugeneyan.com/rss/
+    category: mlops
+    enabled: true
+    priority: 8
+  - name: lilian-weng
+    url: https://lilianweng.github.io/index.xml
+    category: ai-research
+    enabled: true
+    priority: 8
+  - name: import-ai
+    url: https://jack-clark.net/feed/
+    category: ai-research
+    enabled: true
+    priority: 7
+  - name: latent-space
+    url: https://www.latent.space/feed
+    category: ai-engineering
+    enabled: true
+    priority: 8
+  - name: interconnects
+    url: https://www.interconnects.ai/feed
+    category: ai-research
+    enabled: true
+    priority: 7
+  - name: cloudflare-ai
+    url: https://blog.cloudflare.com/tag/ai/rss/
+    category: ai-infrastructure
+    enabled: true
+    priority: 8
+  - name: the-gradient
+    url: https://thegradient.pub/rss/
+    category: ai-research
+    enabled: true
+    priority: 7
+  - name: bair
+    url: https://bair.berkeley.edu/blog/feed.xml
+    category: ai-research
+    enabled: true
+    priority: 7
+  - name: arxiv-cs-lg
+    url: https://rss.arxiv.org/rss/cs.lg
+    category: ai-research
+    enabled: true
+    priority: 6
+  - name: arxiv-cs-se
+    url: https://rss.arxiv.org/rss/cs.se
+    category: software-engineering
+    enabled: true
+    priority: 6
+  - name: arxiv-cs-db
+    url: https://rss.arxiv.org/rss/cs.db
+    category: data-platform
+    enabled: true
+    priority: 6
+  - name: arxiv-stat-ml
+    url: https://rss.arxiv.org/rss/stat.ml
+    category: ai-research
+    enabled: true
+    priority: 6
+  - name: dbt
+    url: https://www.getdbt.com/blog/rss.xml
+    category: data-platform
+    enabled: true
+    priority: 8
+  - name: cncf
+    url: https://www.cncf.io/feed/
+    category: infrastructure
+    enabled: true
+    priority: 7
+  - name: grafana
+    url: https://grafana.com/blog/index.xml
+    category: observability
+    enabled: true
+    priority: 8
+  - name: prometheus
+    url: https://prometheus.io/blog/feed.xml
+    category: observability
+    enabled: true
+    priority: 7
+  - name: mlflow
+    url: https://mlflow.org/blog/rss.xml
+    category: mlops
+    enabled: true
+    priority: 7
+  - name: dagster
+    url: https://dagster.io/blog/rss.xml
+    category: data-platform
+    enabled: true
+    priority: 7
+  - name: duckdb
+    url: https://duckdb.org/feed.xml
+    category: data-platform
+    enabled: true
+    priority: 7
+  - name: materialize
+    url: https://materialize.com/rss.xml
+    category: data-platform
+    enabled: true
+    priority: 7
+  - name: motherduck
+    url: https://motherduck.com/rss.xml
+    category: data-platform
+    enabled: true
+    priority: 7
+  - name: neon
+    url: https://neon.com/blog/rss.xml
+    category: database
+    enabled: true
+    priority: 7
+  - name: aws-machine-learning
+    url: https://aws.amazon.com/blogs/machine-learning/feed/
+    category: mlops
+    enabled: true
+    priority: 8
+  - name: aws-database
+    url: https://aws.amazon.com/blogs/database/feed/
+    category: database
+    enabled: true
+    priority: 8
+  - name: slack-engineering
+    url: https://slack.engineering/feed/
+    category: software-engineering
+    enabled: true
+    priority: 8
+  - name: dropbox-tech
+    url: https://dropbox.tech/feed
+    category: software-engineering
+    enabled: true
+    priority: 7
+  - name: queue-acm
+    url: https://queue.acm.org/rss/feeds/queuecontent.xml
+    category: software-engineering
+    enabled: true
+    priority: 7
+  - name: fly
+    url: https://fly.io/blog/feed.xml
+    category: infrastructure
+    enabled: true
+    priority: 7
+  - name: planet-scale
+    url: https://planetscale.com/blog/rss.xml
+    category: database
+    enabled: true
+    priority: 7
+  - name: docker
+    url: https://www.docker.com/blog/feed/
+    category: infrastructure
+    enabled: true
+    priority: 7
+  - name: engineering-manager
+    url: https://theengineeringmanager.com/feed/
+    category: engineering-leadership
+    enabled: true
+    priority: 7
+  - name: lethain
+    url: https://lethain.com/feeds.xml
+    category: engineering-leadership
+    enabled: true
+    priority: 8
+  - name: charity
+    url: https://charity.wtf/feed/
+    category: engineering-leadership
+    enabled: true
+    priority: 7
+  - name: leaddev
+    url: https://leaddev.com/rss.xml
+    category: engineering-leadership
+    enabled: true
+    priority: 7
+  - name: Meta Engineering
+    url: https://engineering.fb.com/feed/
+    category: software-engineering
+    enabled: true
+    priority: 9
+    notes: "Validated 200 rss+xml from server on 2026-07-04."
+  - name: Google Research
+    url: https://research.google/blog/rss/
+    category: ai-research
+    enabled: true
+    priority: 8
+    notes: "Validated 200 rss+xml from server on 2026-07-04."
+  - name: Google Developers
+    url: "https://developers.googleblog.com/feeds/posts/default?alt=rss"
+    category: developer-tools
+    enabled: true
+    priority: 7
+    notes: "Validated 200 rss+xml from server on 2026-07-04; blocks some non-server IPs with 403."
+  - name: Snowflake Blog
+    url: https://www.snowflake.com/feed/
+    category: data-platform
+    enabled: true
+    priority: 7
+    notes: "Validated 200 rss+xml from server on 2026-07-04."
+  - name: Arize AI Blog
+    url: https://arize.com/blog/feed/
+    category: ai-observability
+    enabled: true
+    priority: 8
+    notes: "Validated 200 rss+xml from server on 2026-07-06."
+  - name: OpenTelemetry Blog
+    url: https://opentelemetry.io/blog/index.xml
+    category: observability
+    enabled: true
+    priority: 7
+    notes: "Validated 200 xml from server on 2026-07-06."
+  - name: Honeycomb Blog
+    url: https://www.honeycomb.io/feed
+    category: observability
+    enabled: true
+    priority: 7
+    notes: "Validated 200 rss+xml from server on 2026-07-06. /blog/rss.xml is 404; use /feed."
+  - name: Datadog Blog
+    url: https://www.datadoghq.com/blog/index.xml
+    category: observability
+    enabled: true
+    priority: 6
+    notes: "Validated 200 xml from server on 2026-07-06. High volume with marketing mix; rely on keyword filter."
+  - name: PyTorch Blog
+    url: https://pytorch.org/blog/feed.xml
+    category: ai-engineering
+    enabled: true
+    priority: 7
+    notes: "Validated 200 rss+xml from server on 2026-07-06."
+  - name: Ahead of AI (Sebastian Raschka)
+    url: https://magazine.sebastianraschka.com/feed
+    category: ai-research
+    enabled: true
+    priority: 8
+    notes: "Validated 200 xml from server on 2026-07-06."
+  - name: ByteByteGo
+    url: https://blog.bytebytego.com/feed
+    category: architecture
+    enabled: true
+    priority: 8
+    notes: "Validated 200 xml from server on 2026-07-06."
+  - name: Marc Brooker
+    url: https://brooker.co.za/blog/rss.xml
+    category: architecture
+    enabled: true
+    priority: 8
+    notes: "Validated 200 text/xml from server on 2026-07-06."
+  - name: Murat Demirbas
+    url: "https://muratbuffalo.blogspot.com/feeds/posts/default?alt=rss"
+    category: architecture
+    enabled: true
+    priority: 7
+    notes: "Validated 200 rss+xml from server on 2026-07-06."
+  - name: Jack Vanlightly
+    url: "https://jack-vanlightly.com/blog?format=rss"
+    category: architecture
+    enabled: true
+    priority: 8
+    notes: "Validated 200 rss+xml from server on 2026-07-06."
+  - name: Pinterest Engineering
+    url: https://medium.com/feed/pinterest-engineering
+    category: software-engineering
+    enabled: true
+    priority: 7
+    notes: "Validated 200 text/xml from server on 2026-07-06."
+  - name: Canva Engineering
+    url: https://www.canva.dev/blog/engineering/feed.xml
+    category: software-engineering
+    enabled: true
+    priority: 6
+    notes: "Validated 200 text/xml from server on 2026-07-06. Low posting volume."
+  - name: Grab Engineering
+    url: https://engineering.grab.com/feed.xml
+    category: software-engineering
+    enabled: true
+    priority: 7
+    notes: "Validated 200 xml from server on 2026-07-06."
+  - name: Discord Blog
+    url: https://discord.com/blog/rss.xml
+    category: software-engineering
+    enabled: true
+    priority: 6
+    notes: "Validated 200 rss+xml from server on 2026-07-06. Mixed product/eng posts; rely on keyword filter."
+
+candidates_without_verified_rss:
+  - Shopify Engineering  # blog.atom still serves HTML (rechecked 2026-07-06)
+  - LlamaIndex  # medium.com/feed/llamaindex-blog works but is stale since Mar 2024
+  - Weights and Biases  # fully-connected/rss.xml still serves HTML (rechecked 2026-07-06)
+  - High Scalability  # highscalability.com/rss/ valid RSS but stale since May 2024 (checked 2026-07-06)
+  - vLLM Blog  # blog.vllm.ai/feed.xml is 404 (checked 2026-07-06)
+  - Meta AI Blog  # ai.meta.com/blog/rss/ is 404 (checked 2026-07-06)
+  - Mistral AI  # mistral.ai/feed.xml is 404 (checked 2026-07-06)
+  - Modal Blog  # modal.com/blog/feed is 404 (checked 2026-07-06)
+  - Langfuse  # no feed at /rss.xml or /blog/rss.xml (checked 2026-07-06)
+  - Anthropic Engineering  # anthropic.com/engineering/rss.xml is 404 (checked 2026-07-06)

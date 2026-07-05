@@ -1,0 +1,97 @@
+# Match: case-insensitive, word-boundary regex, against title + first 1500 chars.
+keywords:
+  # Engineering leadership & org (was entirely missing)
+  - engineering manager
+  - engineering leadership
+  - tech lead
+  - staff engineer
+  - org design
+  - team topologies
+  - developer productivity
+  - developer experience
+  - platform engineering
+  - technical debt
+  - tech debt
+  - incident
+  - postmortem
+  - on-call
+  - sre
+  - reliability
+
+  # Data engineering & databases
+  - data engineering
+  - data platform
+  - data pipeline
+  - data quality
+  - data mesh
+  - data contract
+  - data warehouse
+  - lakehouse
+  - etl
+  - dbt
+  - spark
+  - flink
+  - airflow
+  - iceberg
+  - kafka
+  - streaming
+  - database
+  - postgres
+  - mysql
+  - sql
+  - clickhouse
+  - duckdb
+  - redis
+  - sharding
+  - replication
+  - olap
+
+  # Backend & architecture
+  - architecture
+  - backend
+  - microservice
+  - monolith
+  - distributed
+  - api design
+  - grpc
+  - event-driven
+  - scalability
+  - latency
+  - throughput
+  - caching
+  - message queue
+  - concurrency
+  - resilience
+  - observability
+  - schema
+  - infrastructure
+  - kubernetes
+
+  # AI/ML — bounded, since generic AI news is your biggest noise source
+  - machine learning
+  - mlops
+  - llm
+  - ai agent
+  - agentic
+  - inference
+  - rag
+  - embedding
+  - fine-tuning
+  - feature store
+  - data science
+  - a/b test
+  - experimentation
+
+# Apply to TITLE ONLY — footers and CTAs will false-positive on full text
+excluded_patterns:
+  - webinar
+  - "sign up"
+  - "register now"
+  - sponsored
+  - "press release"
+  - "we're hiring"
+  - "job opening"
+  - "free trial"
+  - discount
+  - "black friday"
+  - "annual plan"

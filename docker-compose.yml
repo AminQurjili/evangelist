@@ -1,0 +1,45 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-telbot}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-telbot-dev-password}
+      POSTGRES_DB: ${POSTGRES_DB:-telbot}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5434:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U telbot -d telbot"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  app:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "8090:8080"
+
+  admin-ui:
+    build: ./admin-ui
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      BACKEND_URL: http://app:8080
+    depends_on:
+      - app
+    ports:
+      - "8091:3000"
+
+volumes:
+  postgres-data:

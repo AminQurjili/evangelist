@@ -1,0 +1,11 @@
+# Who the channel writes for and what subjects it accepts.
+audience: "software engineers, tech managers and tech evangelists"
+focus:
+  - AI engineering, LLMs and agentic systems
+  - software architecture and distributed systems
+  - data engineering and data platforms
+  - MLOps and machine learning in production
+  - cloud infrastructure and observability
+  - developer tools and productivity
+  - engineering leadership
+  - explainable ai and agentic ai observability
