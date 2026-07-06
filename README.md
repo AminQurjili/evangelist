@@ -130,19 +130,14 @@ npm run dev
 
 Set `BACKEND_URL` if the backend is not available at `http://localhost:8090`.
 
-## Deployment
+## CI And Deployment
 
-Pull requests run lint (`ruff`) and tests through `.github/workflows/ci.yml`.
-On `main`, GitHub Actions runs tests, then deploys over SSH. The deploy job:
+`.github/workflows/ci.yml` runs lint (`ruff`) and tests on pull requests and
+pushes to `main`.
 
-1. Connects to the server with `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_SSH_KEY`, and optional `DEPLOY_PORT`.
-2. Changes into `DEPLOY_PATH` if set as a GitHub Actions variable, otherwise `/opt/tel-bot`.
-3. Fetches the same GitHub repository that triggered the workflow.
-4. Builds and restarts Docker Compose on the server.
-5. Waits for local `/readyz` on `127.0.0.1:8090`.
-6. Optionally runs an external smoke check with `DEPLOY_HEALTH_URL`.
-
-Server-side production secrets belong in the uncommitted `.env` file in the deploy directory.
+There is no bundled deploy pipeline. To deploy, run the Docker Compose stack
+on your own host and keep production secrets in an uncommitted `.env` file in
+the deploy directory.
 
 ## Verification
 
@@ -164,7 +159,6 @@ npm run build
 
 - `.env` and `.env.*` are ignored; only `.env.example` should be committed.
 - `.codebase-memory/` is ignored because it can contain local graph artifacts and absolute paths.
-- The deploy workflow references GitHub Secrets and the triggering repository instead of committing deploy credentials or a personal repository URL.
 - Telegram transport errors are sanitized so the bot token is not copied into pipeline failure text.
 
 ## License
