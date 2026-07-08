@@ -158,7 +158,6 @@ npm run build
 ## Secret Hygiene
 
 - `.env` and `.env.*` are ignored; only `.env.example` should be committed.
-- `.codebase-memory/` is ignored because it can contain local graph artifacts and absolute paths.
 - Telegram transport errors are sanitized so the bot token is not copied into pipeline failure text.
 
 ## License
